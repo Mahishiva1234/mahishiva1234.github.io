@@ -5,47 +5,108 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Claire Torrez, cybersecurity and compliance consultant in San Diego. Explore selected work in IT audit and GRC engineering.">
 <title>Claire Torrez | Cybersecurity &amp; Compliance</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--paper:#f7f6ef;--ink:#122b24;--muted:#435851;--line:#cbd3c7;--accent:#d8eb98}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.65 system-ui,sans-serif}
-.wrap{width:min(1120px,calc(100% - 48px));margin:auto}
-a{color:inherit;text-underline-offset:.25em}a:hover{text-decoration-thickness:2px}a:focus-visible{outline:3px solid #527420;outline-offset:5px}
-header,.links,footer{display:flex;flex-wrap:wrap;align-items:center;gap:1.25rem}
-header{justify-content:space-between;border-bottom:1px solid var(--line);padding:1.3rem 0}
-.brand{font-weight:750;text-decoration:none}
-nav{display:flex;flex-wrap:wrap;gap:1rem}
-nav a{font-size:.9rem}
-.hero{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:4vw;padding:clamp(3rem,9vw,8rem) 0}
-.eyebrow,.meta{color:var(--muted);font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;font-weight:650}
-h1,h2,h3,p{margin:0}h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.04;letter-spacing:-.045em}
-h1{font-size:clamp(3.25rem,8vw,7rem)}h2{font-size:clamp(2.45rem,5vw,4rem)}h3{line-height:1.25;font-size:1.2rem}
-.hero h1{margin:.3em 0 .18em}.lead{max-width:50ch;color:var(--muted);font-size:1.1rem}.role{margin-bottom:.4rem;font-weight:700}.links{margin-top:1.5rem}.button{display:inline-block;padding:.65rem 1rem;background:var(--ink);color:white;border-radius:6px;text-decoration:none}
-.scene{display:grid;place-items:center;min-height:320px;overflow:hidden;border-radius:12px;background:radial-gradient(ellipse at 55% 40%,#375d49,#142d26 72%);perspective:670px}
-.sculpture{width:148px;height:148px;position:relative;transform-style:preserve-3d;transform:rotateX(-25deg) rotateY(34deg) rotateZ(-9deg);animation:turn 16s ease-in-out infinite alternate}
-.face{position:absolute;inset:0;border:1px solid #e5f4bd;background:repeating-linear-gradient(0deg,transparent 0 23px,#efffc238 24px 25px),repeating-linear-gradient(90deg,transparent 0 23px,#efffc238 24px 25px),var(--surface,#779744);box-shadow:inset 0 0 26px #ecffb838}
-.front{transform:translateZ(74px)}.right{transform:rotateY(90deg) translateZ(74px);--surface:#446b42}.back{transform:rotateY(180deg) translateZ(74px)}.left{transform:rotateY(-90deg) translateZ(74px);--surface:#446b42}.top{transform:rotateX(90deg) translateZ(74px);--surface:#bed779}.bottom{transform:rotateX(-90deg) translateZ(74px);--surface:#456841}
-@keyframes turn{to{transform:rotateX(-31deg) rotateY(74deg) rotateZ(6deg)}}
-section:not(.hero){padding:3.4rem 0;border-top:1px solid var(--line)}
-.cards{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1.5rem}
-article.card{border:1px solid var(--line);border-radius:10px;padding:1.4rem;background:#fffdf7;display:flex;flex-direction:column;gap:.65rem}
-.card a{align-self:start;margin-top:auto;font-weight:650}.card p,.job p,.background p{color:var(--muted)}
-.job{display:grid;grid-template-columns:1fr 1.6fr;gap:.6rem 2rem;padding:1.2rem 0;border-bottom:1px solid var(--line)}.job:last-child{border:0}.job:first-of-type{margin-top:1rem}
-.background{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}.background h3{margin-bottom:.55rem}
-footer{border-top:1px solid var(--line);padding:1.4rem 0 2rem;justify-content:space-between}
-@media(max-width:700px){.hero,.cards,.job,.background{grid-template-columns:1fr}.scene{min-height:235px;margin-top:1rem}.sculpture{scale:.78}.wrap{width:calc(100% - 32px)}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.sculpture{animation:none}}
-@media print{header,.scene,.links,footer{display:none}.hero{display:block;padding:1rem 0}.wrap{width:100%}article,section{break-inside:avoid}}
+:root {
+  color-scheme: light;
+  --paper: #f3f1eb;
+  --panel: #fffcf6;
+  --ink: #182a22;
+  --muted: #4d5d53;
+  --line: #d4d9ce;
+  --green: #214437;
+  --mint: #cee7b7;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.5 "DM Sans", system-ui, sans-serif; }
+.wrap { width: min(1320px, calc(100% - 48px)); margin-inline: auto; }
+a { color: inherit; text-underline-offset: .2em; }
+a:focus-visible { outline: 3px solid #527420; outline-offset: 3px; border-radius: 2px; }
+.skip { position: fixed; top: .5rem; left: 1rem; z-index: 2; padding: .75rem; color: white; background: var(--green); transform: translateY(-160%); }
+.skip:focus { transform: none; }
+header, footer, nav, .links, .card-links { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem 1rem; }
+header, footer { justify-content: space-between; }
+header { min-height: 64px; }
+.brand { display: inline-flex; align-items: center; gap: .6rem; font-weight: 700; text-decoration: none; min-height: 44px; }
+.monogram { display: grid; place-items: center; width: 32px; aspect-ratio: 1; border-radius: 50%; background: var(--green); color: white; font-size: .75rem; letter-spacing: .06em; }
+nav a, .links a, .card a, footer a { display: inline-flex; align-items: center; gap: .3rem; min-height: 44px; }
+nav a { text-decoration: none; }
+nav a:hover, .card a:hover { text-decoration: underline; }
+.hero { display: grid; grid-template-columns: 1.25fr 1fr; align-items: center; overflow: hidden; border-radius: 22px; background: var(--green); color: white; }
+.hero > div:first-child { padding: clamp(1.4rem, 3.3vw, 3.25rem); }
+h1, h2, h3, p { margin: 0; }
+h1, h2 { font: 400 clamp(3.3rem, 6.5vw, 6.2rem)/.93 "Instrument Serif", Georgia, serif; letter-spacing: -.035em; }
+h1 { margin: .12em 0 .15em; }
+h2 { font-size: clamp(2.65rem, 4vw, 3.7rem); }
+h3 { font-size: 1.12rem; line-height: 1.25; }
+.eyebrow, .meta { color: var(--muted); font-size: .76rem; letter-spacing: .1em; text-transform: uppercase; font-weight: 700; }
+.eyebrow { color: var(--mint); }
+.role { font-weight: 700; margin-bottom: .35rem; }
+.lead { max-width: 51ch; color: #edf3e8; }
+.links { margin-top: .9rem; }
+.button { padding-inline: .85rem; background: var(--mint); color: var(--ink); border-radius: 6px; font-weight: 700; text-decoration: none; transition: background .18s ease; }
+.button:hover { background: #e9f5d1; }
+.hero a:focus-visible { outline-color: #eefbd6; }
+.scene { display: grid; place-items: center; min-height: 225px; height: 100%; position: relative; isolation: isolate; perspective: 700px; background: radial-gradient(ellipse at 52% 52%, #5a846a, transparent 63%); }
+.scene::before, .scene::after { content: ""; position: absolute; width: min(76%, 360px); aspect-ratio: 1; border: 1px solid #adcdb34d; border-radius: 50%; transform: rotateX(61deg) rotateZ(-22deg); z-index: -1; }
+.scene::after { scale: 1.2; }
+.sculpture { width: 124px; height: 124px; position: relative; transform-style: preserve-3d; transform: rotateX(-23deg) rotateY(32deg) rotateZ(-12deg); animation: turn 14s ease-in-out infinite alternate; }
+.face { position: absolute; inset: 0; border: 1px solid #e1f0c1; background: repeating-linear-gradient(0deg, transparent 0 30px, #f5ffd34d 30px 31px), repeating-linear-gradient(90deg, transparent 0 30px, #f5ffd34d 30px 31px), linear-gradient(145deg, #ffffff30, transparent), var(--surface, #739c65); box-shadow: inset 0 0 28px #d6efa344; }
+.front { transform: translateZ(62px); }
+.right { transform: rotateY(90deg) translateZ(62px); --surface: #426852; }
+.back { transform: rotateY(180deg) translateZ(62px); }
+.left { transform: rotateY(-90deg) translateZ(62px); --surface: #426852; }
+.top { transform: rotateX(90deg) translateZ(62px); --surface: #b5cf8b; }
+.bottom { transform: rotateX(-90deg) translateZ(62px); --surface: #456841; }
+@keyframes turn { to { transform: rotateX(-29deg) rotateY(61deg) rotateZ(-7deg); } }
+section:not(.hero) { margin-top: 1.65rem; padding-bottom: 1.55rem; border-bottom: 1px solid var(--line); }
+.cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .85rem; margin-top: .8rem; }
+.card { display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--line); border-radius: 13px; background: var(--panel); box-shadow: 0 2px 5px #182a2209; }
+.project-art { display: flex; justify-content: space-between; align-items: flex-end; position: relative; isolation: isolate; overflow: hidden; min-height: 72px; padding: .65rem .9rem; background: var(--tint); color: var(--figure); }
+.project-art span { font-size: .72rem; font-weight: 700; letter-spacing: .13em; }
+.project-art i { position: absolute; top: -12px; right: 13%; height: 105px; aspect-ratio: 1; border: 1px solid currentColor; opacity: .5; transform: rotate(-22deg) skew(9deg); box-shadow: 9px 9px 0 -1px var(--tint), 9px 9px currentColor, 18px 18px 0 -1px var(--tint), 18px 18px currentColor; z-index: -1; }
+.hub { --tint: #dce9d6; --figure: #365841; }
+.radar { --tint: #dbe7eb; --figure: #365568; }
+.radar .project-art i { border-radius: 50%; }
+.roadmap { --tint: #eee0d0; --figure: #714b38; }
+.roadmap .project-art i { transform: rotate(-38deg) scale(.9); border-radius: 35% 6%; }
+.audit { --tint: #e8e0ed; --figure: #5c436b; }
+.audit .project-art i { transform: rotate(-39deg) scale(.85); border-radius: 14%; }
+.card-body { display: flex; flex: 1; flex-direction: column; gap: .42rem; padding: .85rem .9rem .25rem; }
+.card-body > a, .card-links { margin-top: auto; }
+.card a { font-size: .88rem; font-weight: 700; text-decoration: none; color: var(--green); }
+.card p, .job p, .background p { color: var(--muted); }
+.job { display: grid; grid-template-columns: minmax(14rem, 1fr) 2fr; gap: .4rem 1.2rem; padding: .75rem 0; }
+.job + .job { border-top: 1px solid var(--line); }
+.job:first-of-type { margin-top: .4rem; }
+.job .meta { margin-top: .15rem; }
+.background { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.background h3 { margin-bottom: .3rem; }
+footer { padding: .65rem 0; }
+@media (max-width: 1000px) { .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 620px) {
+  .wrap { width: calc(100% - 28px); }
+  header { padding: .35rem 0; }
+  .hero, .job, .background { grid-template-columns: 1fr; }
+  .scene { min-height: 138px; }
+  .sculpture { scale: .65; }
+  .scene::before, .scene::after { width: min(57%, 240px); }
+}
+@media (max-width: 445px) { .cards { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .sculpture { animation: none; } .button { transition: none; } }
+@media print { header, .scene, .links, footer { display: none; } .hero { display: block; background: white; color: black; } .hero .lead, .eyebrow { color: black; } .wrap { width: 100%; } article, section { break-inside: avoid; } }
 </style>
 </head>
 <body id="top">
+<a class="skip" href="#main">Skip to content</a>
 <div class="wrap">
 <header>
-<a class="brand" href="#top">Claire Torrez</a>
+<a class="brand" href="#top"><span class="monogram" aria-hidden="true">CT</span> Claire Torrez</a>
 <nav aria-label="Main navigation"><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
 </header>
-<main>
+<main id="main">
 <section class="hero" aria-labelledby="name">
 <div>
 <p class="eyebrow">San Diego, California</p>
@@ -59,14 +120,28 @@ footer{border-top:1px solid var(--line);padding:1.4rem 0 2rem;justify-content:sp
 <section id="work">
 <h2>Selected projects</h2>
 <div class="cards">
-<article class="card"><p class="meta">IT audit</p><h3>IT General Controls Testing</h3><p>Built a workbook for 10 IT general controls, with eight manual tests using fictional evidence and two automated checks using outputs from an Ubuntu lab VM.</p><a href="https://github.com/clairetorrez/itgc-testing">Review workbook and workpapers</a></article>
-<article class="card"><p class="meta">GRC engineering</p><h3>GRC Engineering Roadmap</h3><p>Built a self-paced curriculum with labs, milestones, and a progress tracker for developing practical GRC engineering skills.</p><a href="https://grc-engineering-roadmap.vercel.app/">Explore the roadmap</a><a href="https://github.com/clairetorrez/grc-engineering-roadmap">View source</a></article>
+<article class="card hub">
+<div class="project-art" aria-hidden="true"><span>CMMC</span><i></i></div>
+<div class="card-body"><p class="meta">Federal compliance</p><h3>CMMC Practitioner Hub</h3><p>A reference for practitioners working through CUI scoping, evidence, cloud inheritance, and assessment readiness.</p><a href="https://cmmc-practitioner-hub.vercel.app/">Visit practitioner hub <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="card radar">
+<div class="project-art" aria-hidden="true"><span>RADAR</span><i></i></div>
+<div class="card-body"><p class="meta">Resource discovery</p><h3>Cyber GRC Radar</h3><p>A curated feed of cybersecurity training, certification deals, events, and career resources.</p><a href="https://cybergrc-radar.vercel.app/">Explore the feed <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="card roadmap">
+<div class="project-art" aria-hidden="true"><span>ROADMAP</span><i></i></div>
+<div class="card-body"><p class="meta">GRC engineering</p><h3>GRC Engineering Roadmap</h3><p>A self-paced curriculum with labs, milestones, and a tracker for practical GRC engineering skills.</p><div class="card-links"><a href="https://grc-engineering-roadmap.vercel.app/">Explore roadmap <span aria-hidden="true">↗</span></a><a href="https://github.com/clairetorrez/grc-engineering-roadmap">Source</a></div></div>
+</article>
+<article class="card audit">
+<div class="project-art" aria-hidden="true"><span>ITGC</span><i></i></div>
+<div class="card-body"><p class="meta">IT audit</p><h3>IT General Controls Testing</h3><p>A 10-control workbook with eight manual tests using fictional evidence and two automated Ubuntu lab checks.</p><a href="https://github.com/clairetorrez/itgc-testing">Review workpapers <span aria-hidden="true">↗</span></a></div>
+</article>
 </div>
 </section>
 <section id="experience">
 <h2>Experience</h2>
 <article class="job"><div><h3>Fortreum</h3><p>Cyber Defense and Readiness Consultant I</p><p class="meta">Oct 2025 to present</p></div><p>Support federal compliance readiness through gap assessments, control documentation, and evidence validation. Review SSPs, POA&amp;Ms, policies, and assessment reports for client delivery.</p></article>
-<article class="job"><div><h3>Salesforce <small>(via Swoon Group)</small></h3><p>Product Analyst</p><p class="meta">Aug 2023 to Oct 2025</p></div><p>Supported a nine-workstream federal enclave migration. Translated stakeholder requirements into delivery plans and owned user acceptance testing, from test scenarios through sign-off criteria.</p></article>
+<article class="job"><div><h3>Salesforce</h3><p>Product Analyst</p><p class="meta">Aug 2023 to Oct 2025</p></div><p>Supported a nine-workstream federal enclave migration. Translated stakeholder requirements into delivery plans and owned user acceptance testing, from test scenarios through sign-off criteria.</p></article>
 <article class="job"><div><h3>Komodo Health</h3><p>Business Analyst II</p><p class="meta">Jan 2020 to Aug 2023</p></div><p>Delivered 15+ Salesforce implementations in healthcare and life sciences. Produced traceability matrices, test plans, and quality reports for validation against 21 CFR Part 11, Annex 11, and GAMP 5.</p></article>
 </section>
 <section class="background" aria-label="Credentials and education">

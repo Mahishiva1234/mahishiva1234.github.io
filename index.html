@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Claire Torrez, cybersecurity and compliance consultant in San Diego. Explore selected work in IT audit and GRC engineering.">
 <title>Claire Torrez | Cybersecurity &amp; Compliance</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2040%2040%22%20aria-hidden%3D%22true%22%20focusable%3D%22false%22%3E%3Crect%20width%3D%2240%22%20height%3D%2240%22%20rx%3D%2213%22%20fill%3D%22%23214437%22%2F%3E%3Cpath%20d%3D%22M9%2013l6%203a11%2011%200%200%201%2010%200l6-3v10a11%2011%200%200%201-22%200z%22%20fill%3D%22%23cee7b7%22%2F%3E%3Ccircle%20cx%3D%2215.5%22%20cy%3D%2222%22%20r%3D%224%22%20fill%3D%22%23fffaf0%22%2F%3E%3Ccircle%20cx%3D%2224.5%22%20cy%3D%2222%22%20r%3D%224%22%20fill%3D%22%23fffaf0%22%2F%3E%3Ccircle%20cx%3D%2215.5%22%20cy%3D%2222%22%20r%3D%221.6%22%20fill%3D%22%23214437%22%2F%3E%3Ccircle%20cx%3D%2224.5%22%20cy%3D%2222%22%20r%3D%221.6%22%20fill%3D%22%23214437%22%2F%3E%3Cpath%20d%3D%22M18%2026h4l-2%203zM31%205l1.2%203.8L36%2010l-3.8%201.2L31%2015l-1.2-3.8L26%2010l3.8-1.2z%22%20fill%3D%22%23efd48f%22%2F%3E%3C%2Fsvg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet">
@@ -30,7 +31,7 @@ header, footer, nav, .links, .card-links { display: flex; align-items: center; f
 header, footer { justify-content: space-between; }
 header { min-height: 64px; }
 .brand { display: inline-flex; align-items: center; gap: .6rem; font-weight: 700; text-decoration: none; min-height: 44px; }
-.monogram { display: grid; place-items: center; width: 32px; aspect-ratio: 1; border-radius: 50%; background: var(--green); color: white; font-size: .75rem; letter-spacing: .06em; }
+.brand-icon, .brand-icon svg { display: block; width: 36px; height: 36px; flex: none; }
 nav a, .links a, .card a, footer a { display: inline-flex; align-items: center; gap: .3rem; min-height: 44px; }
 nav a { text-decoration: none; }
 nav a:hover, .card a:hover { text-decoration: underline; }
@@ -101,14 +102,19 @@ footer { padding: .65rem 0; }
 .job-roles li + li, .degree + .degree { margin-top: .65rem; }
 .degree h4 { margin: 0; font-size: 1rem; }
 .degree .meta { margin-top: .15rem; }
+.cert-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .75rem; list-style: none; padding: 0; margin: .8rem 0 0; }
+.cert-card { display: flex; flex-direction: column; gap: .3rem; padding: .8rem .95rem .28rem; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); }
+.cert-card a { display: inline-flex; align-items: center; gap: .35rem; min-height: 44px; align-self: start; margin-top: auto; font-size: .88rem; font-weight: 700; color: var(--green); }
+@media (max-width: 850px) { .cert-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 500px) { .cert-grid { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
 <div class="wrap">
 <header>
-<a class="brand" href="#top"><span class="monogram" aria-hidden="true">CT</span> Claire Torrez</a>
-<nav aria-label="Main navigation"><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+<a class="brand" href="#top"><span class="brand-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="13" fill="#214437"/><path d="M9 13l6 3a11 11 0 0 1 10 0l6-3v10a11 11 0 0 1-22 0z" fill="#cee7b7"/><circle cx="15.5" cy="22" r="4" fill="#fffaf0"/><circle cx="24.5" cy="22" r="4" fill="#fffaf0"/><circle cx="15.5" cy="22" r="1.6" fill="#214437"/><circle cx="24.5" cy="22" r="1.6" fill="#214437"/><path d="M18 26h4l-2 3zM31 5l1.2 3.8L36 10l-3.8 1.2L31 15l-1.2-3.8L26 10l3.8-1.2z" fill="#efd48f"/></svg></span> Claire Torrez</a>
+<nav aria-label="Main navigation"><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a></nav>
 </header>
 <main id="main">
 <section class="hero" aria-labelledby="name">
@@ -150,8 +156,18 @@ footer { padding: .65rem 0; }
 <article class="job"><div><h3>OneTrust</h3><p>Salesforce Administrator</p><p>Contract · Remote</p><p class="meta">Nov 2019 to Jan 2020</p></div></article>
 <article class="job"><div><h3>San Diego Workforce Partnership</h3><p>Salesforce Administrator</p><p>Internship · On-site in San Diego, CA</p><p class="meta">Sep 2019 to Nov 2019</p></div></article>
 </section>
-<section class="background" aria-label="Credentials and education">
-<div><h3>Credentials</h3><p>CMMC Registered Practitioner, AWS Certified Cloud Practitioner, Microsoft Azure Fundamentals, and Salesforce Administrator, Platform App Builder, and Platform Developer I.</p></div>
+<section id="certifications" aria-labelledby="cert-title">
+<h2 id="cert-title">Certifications</h2>
+<ul class="cert-grid" role="list">
+<li class="cert-card"><h3>CMMC Registered Practitioner (RP)</h3><p class="meta">The Cyber AB</p><a href="https://cyberab.org/Marketplace" aria-label="Search directory for CMMC Registered Practitioner (RP)">Search directory <span aria-hidden="true">↗</span></a></li>
+<li class="cert-card"><h3>AWS Certified Cloud Practitioner</h3><p class="meta">Amazon Web Services</p><a href="https://aws.amazon.com/verification" aria-label="AWS verification for AWS Certified Cloud Practitioner">AWS verification <span aria-hidden="true">↗</span></a></li>
+<li class="cert-card"><h3>Microsoft Certified: Azure Fundamentals (AZ-900)</h3><p class="meta">Microsoft</p><a href="https://learn.microsoft.com/en-us/credentials/certifications/cred-share-validate" aria-label="Verification guide for Microsoft Certified: Azure Fundamentals (AZ-900)">Verification guide <span aria-hidden="true">↗</span></a></li>
+<li class="cert-card"><h3>Salesforce Certified Administrator</h3><p class="meta">Salesforce</p><a href="https://trailblazer.salesforce.com/credentials/certification" aria-label="Verify on Salesforce for Salesforce Certified Administrator">Verify on Salesforce <span aria-hidden="true">↗</span></a></li>
+<li class="cert-card"><h3>Salesforce Certified Platform App Builder</h3><p class="meta">Salesforce</p><a href="https://trailblazer.salesforce.com/credentials/certification" aria-label="Verify on Salesforce for Salesforce Certified Platform App Builder">Verify on Salesforce <span aria-hidden="true">↗</span></a></li>
+<li class="cert-card"><h3>Salesforce Certified Platform Developer I</h3><p class="meta">Salesforce</p><a href="https://trailblazer.salesforce.com/credentials/certification" aria-label="Verify on Salesforce for Salesforce Certified Platform Developer I">Verify on Salesforce <span aria-hidden="true">↗</span></a></li>
+</ul>
+</section>
+<section class="background" aria-label="Education">
 <div>
 <h3>Education</h3>
 <article class="degree"><h4>Penn State University</h4><p>Master of Professional Studies (MPS), Cybersecurity Analytics and Operations</p><p class="meta">In progress · Aug 2026 to expected Aug 2028</p></article>
@@ -164,4 +180,5 @@ footer { padding: .65rem 0; }
 </div>
 </body>
 </html>
+
 

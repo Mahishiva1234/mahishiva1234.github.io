@@ -151,6 +151,13 @@ footer { padding: .65rem 0; }
   .timeline-date::after { display:none; }
 }
 @media print { .experience-card::details-content { content-visibility:visible; } }
+.connect-panel { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 2rem; padding:clamp(1rem,3vw,1.85rem); border:1px solid var(--line); border-radius:16px; background:var(--panel); }
+.connect-panel h2 { font-size:clamp(2.35rem,4vw,3.25rem); }
+.connect-panel p { color:var(--muted); margin-top:.45rem; }
+.connect-actions { display:flex; flex-wrap:wrap; gap:.65rem; }
+.connect-actions a { display:inline-flex; min-height:44px; align-items:center; justify-content:center; padding:0 1.15rem; border:1px solid var(--line); border-radius:999px; color:var(--green); font-weight:700; text-decoration:none; }
+.connect-actions a:first-child { background:var(--green); border-color:var(--green); color:white; }
+.connect-actions a:hover { text-decoration:underline; }
 </style>
 </head>
 <body id="top">
@@ -158,7 +165,7 @@ footer { padding: .65rem 0; }
 <div class="wrap">
 <header>
 <a class="brand" href="#top"><span class="brand-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="13" fill="#214437"/><path d="M9 13l6 3a11 11 0 0 1 10 0l6-3v10a11 11 0 0 1-22 0z" fill="#cee7b7"/><circle cx="15.5" cy="22" r="4" fill="#fffaf0"/><circle cx="24.5" cy="22" r="4" fill="#fffaf0"/><circle cx="15.5" cy="22" r="1.6" fill="#214437"/><circle cx="24.5" cy="22" r="1.6" fill="#214437"/><path d="M18 26h4l-2 3zM31 5l1.2 3.8L36 10l-3.8 1.2L31 15l-1.2-3.8L26 10l3.8-1.2z" fill="#efd48f"/></svg></span> Claire Torrez</a>
-<nav aria-label="Main navigation"><a href="#about">About</a><a href="#resume">Résumé</a><a href="#work">Projects</a><a href="#labs">Labs</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a></nav>
+<nav aria-label="Main navigation"><a href="#about">About</a><a href="#resume">Résumé</a><a href="#work">Projects</a><a href="#labs">Labs</a><a href="#certifications">Certifications</a><a href="#contact">Connect</a></nav>
 </header>
 <main id="main">
 <section class="hero" aria-labelledby="name">
@@ -269,12 +276,19 @@ footer { padding: .65rem 0; }
 <li class="cert-card"><h4>Microsoft Certified: Azure Fundamentals (AZ-900)</h4><p class="meta">Microsoft</p><a href="https://learn.microsoft.com/en-gb/users/clairetorrez-4084/credentials/43ca0d88b1b393c8" aria-label="Verify Microsoft Certified: Azure Fundamentals (AZ-900)">Verify credential <span aria-hidden="true">↗</span></a></li>
 </ul></div>
 </section>
-<section id="contact"><h2>Contact</h2><div class="links"><a class="button" href="https://www.linkedin.com/in/clairetorrez/">Connect on LinkedIn</a><a href="https://github.com/clairetorrez">View GitHub profile</a></div></section>
+<section id="contact" aria-labelledby="connect-title">
+<div class="connect-panel">
+<div><h2 id="connect-title">Let’s connect</h2>
+<p>Reach out on LinkedIn to talk security compliance, IT audit, or GRC engineering.</p></div>
+<div class="connect-actions"><a href="https://www.linkedin.com/in/clairetorrez/">LinkedIn</a><a href="https://github.com/clairetorrez">GitHub</a></div>
+</div>
+</section>
 </main>
 <footer><span>Claire Torrez</span><a href="#top">Back to top</a></footer>
 </div>
 </body>
 </html>
+
 
 
 

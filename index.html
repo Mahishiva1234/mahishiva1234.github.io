@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Claire Torrez, cybersecurity and compliance consultant in San Diego. Explore selected work in IT audit and GRC engineering.">
+<title>Claire Torrez | Cybersecurity &amp; Compliance</title>
+<style>
+:root{color-scheme:light;--paper:#f7f6ef;--ink:#122b24;--muted:#435851;--line:#cbd3c7;--accent:#d8eb98}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.65 system-ui,sans-serif}
+.wrap{width:min(1120px,calc(100% - 48px));margin:auto}
+a{color:inherit;text-underline-offset:.25em}a:hover{text-decoration-thickness:2px}a:focus-visible{outline:3px solid #527420;outline-offset:5px}
+header,.links,footer{display:flex;flex-wrap:wrap;align-items:center;gap:1.25rem}
+header{justify-content:space-between;border-bottom:1px solid var(--line);padding:1.3rem 0}
+.brand{font-weight:750;text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:1rem}
+nav a{font-size:.9rem}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:4vw;padding:clamp(3rem,9vw,8rem) 0}
+.eyebrow,.meta{color:var(--muted);font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;font-weight:650}
+h1,h2,h3,p{margin:0}h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.04;letter-spacing:-.045em}
+h1{font-size:clamp(3.25rem,8vw,7rem)}h2{font-size:clamp(2.45rem,5vw,4rem)}h3{line-height:1.25;font-size:1.2rem}
+.hero h1{margin:.3em 0 .18em}.lead{max-width:50ch;color:var(--muted);font-size:1.1rem}.role{margin-bottom:.4rem;font-weight:700}.links{margin-top:1.5rem}.button{display:inline-block;padding:.65rem 1rem;background:var(--ink);color:white;border-radius:6px;text-decoration:none}
+.scene{display:grid;place-items:center;min-height:320px;overflow:hidden;border-radius:12px;background:radial-gradient(ellipse at 55% 40%,#375d49,#142d26 72%);perspective:670px}
+.sculpture{width:148px;height:148px;position:relative;transform-style:preserve-3d;transform:rotateX(-25deg) rotateY(34deg) rotateZ(-9deg);animation:turn 16s ease-in-out infinite alternate}
+.face{position:absolute;inset:0;border:1px solid #e5f4bd;background:repeating-linear-gradient(0deg,transparent 0 23px,#efffc238 24px 25px),repeating-linear-gradient(90deg,transparent 0 23px,#efffc238 24px 25px),var(--surface,#779744);box-shadow:inset 0 0 26px #ecffb838}
+.front{transform:translateZ(74px)}.right{transform:rotateY(90deg) translateZ(74px);--surface:#446b42}.back{transform:rotateY(180deg) translateZ(74px)}.left{transform:rotateY(-90deg) translateZ(74px);--surface:#446b42}.top{transform:rotateX(90deg) translateZ(74px);--surface:#bed779}.bottom{transform:rotateX(-90deg) translateZ(74px);--surface:#456841}
+@keyframes turn{to{transform:rotateX(-31deg) rotateY(74deg) rotateZ(6deg)}}
+section:not(.hero){padding:3.4rem 0;border-top:1px solid var(--line)}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1.5rem}
+article.card{border:1px solid var(--line);border-radius:10px;padding:1.4rem;background:#fffdf7;display:flex;flex-direction:column;gap:.65rem}
+.card a{align-self:start;margin-top:auto;font-weight:650}.card p,.job p,.background p{color:var(--muted)}
+.job{display:grid;grid-template-columns:1fr 1.6fr;gap:.6rem 2rem;padding:1.2rem 0;border-bottom:1px solid var(--line)}.job:last-child{border:0}.job:first-of-type{margin-top:1rem}
+.background{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}.background h3{margin-bottom:.55rem}
+footer{border-top:1px solid var(--line);padding:1.4rem 0 2rem;justify-content:space-between}
+@media(max-width:700px){.hero,.cards,.job,.background{grid-template-columns:1fr}.scene{min-height:235px;margin-top:1rem}.sculpture{scale:.78}.wrap{width:calc(100% - 32px)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.sculpture{animation:none}}
+@media print{header,.scene,.links,footer{display:none}.hero{display:block;padding:1rem 0}.wrap{width:100%}article,section{break-inside:avoid}}
+</style>
+</head>
+<body id="top">
+<div class="wrap">
+<header>
+<a class="brand" href="#top">Claire Torrez</a>
+<nav aria-label="Main navigation"><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+</header>
+<main>
+<section class="hero" aria-labelledby="name">
+<div>
+<p class="eyebrow">San Diego, California</p>
+<h1 id="name">Claire Torrez</h1>
+<p class="role">Cybersecurity &amp; compliance consultant</p>
+<p class="lead">I help teams in regulated industries document security controls, validate evidence, and prepare for CMMC, NIST SP 800-171, and FedRAMP assessments.</p>
+<div class="links"><a class="button" href="#work">Explore my work</a><a href="https://github.com/clairetorrez">GitHub</a></div>
+</div>
+<div class="scene" aria-hidden="true"><div class="sculpture"><div class="face front"></div><div class="face right"></div><div class="face back"></div><div class="face left"></div><div class="face top"></div><div class="face bottom"></div></div></div>
+</section>
+<section id="work">
+<h2>Selected projects</h2>
+<div class="cards">
+<article class="card"><p class="meta">IT audit</p><h3>IT General Controls Testing</h3><p>Built a workbook for 10 IT general controls, with eight manual tests using fictional evidence and two automated checks using outputs from an Ubuntu lab VM.</p><a href="https://github.com/clairetorrez/itgc-testing">Review workbook and workpapers</a></article>
+<article class="card"><p class="meta">GRC engineering</p><h3>GRC Engineering Roadmap</h3><p>Built a self-paced curriculum with labs, milestones, and a progress tracker for developing practical GRC engineering skills.</p><a href="https://grc-engineering-roadmap.vercel.app/">Explore the roadmap</a><a href="https://github.com/clairetorrez/grc-engineering-roadmap">View source</a></article>
+</div>
+</section>
+<section id="experience">
+<h2>Experience</h2>
+<article class="job"><div><h3>Fortreum</h3><p>Cyber Defense and Readiness Consultant I</p><p class="meta">Oct 2025 to present</p></div><p>Support federal compliance readiness through gap assessments, control documentation, and evidence validation. Review SSPs, POA&amp;Ms, policies, and assessment reports for client delivery.</p></article>
+<article class="job"><div><h3>Salesforce <small>(via Swoon Group)</small></h3><p>Product Analyst</p><p class="meta">Aug 2023 to Oct 2025</p></div><p>Supported a nine-workstream federal enclave migration. Translated stakeholder requirements into delivery plans and owned user acceptance testing, from test scenarios through sign-off criteria.</p></article>
+<article class="job"><div><h3>Komodo Health</h3><p>Business Analyst II</p><p class="meta">Jan 2020 to Aug 2023</p></div><p>Delivered 15+ Salesforce implementations in healthcare and life sciences. Produced traceability matrices, test plans, and quality reports for validation against 21 CFR Part 11, Annex 11, and GAMP 5.</p></article>
+</section>
+<section class="background" aria-label="Credentials and education">
+<div><h3>Credentials</h3><p>CMMC Registered Practitioner, AWS Certified Cloud Practitioner, Microsoft Azure Fundamentals, and Salesforce Administrator, Platform App Builder, and Platform Developer I.</p></div>
+<div><h3>Education</h3><p>Bachelor of Science in Natural Science, Excelsior College</p></div>
+</section>
+<section id="contact"><h2>Contact</h2><div class="links"><a class="button" href="https://www.linkedin.com/in/clairetorrez/">Connect on LinkedIn</a><a href="https://github.com/clairetorrez">View GitHub profile</a></div></section>
+</main>
+<footer><span>Claire Torrez</span><a href="#top">Back to top</a></footer>
+</div>
+</body>
+</html>

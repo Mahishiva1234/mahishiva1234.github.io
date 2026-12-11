@@ -107,6 +107,8 @@ footer { padding: .65rem 0; }
 .cert-card a { display: inline-flex; align-items: center; gap: .35rem; min-height: 44px; align-self: start; margin-top: auto; font-size: .88rem; font-weight: 700; color: var(--green); }
 @media (max-width: 850px) { .cert-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 500px) { .cert-grid { grid-template-columns: 1fr; } }
+.job-details { margin: 0; padding-inline-start: 1.15rem; color: var(--muted); }
+.job-details li + li { margin-top: .35rem; }
 </style>
 </head>
 <body id="top">
@@ -150,9 +152,22 @@ footer { padding: .65rem 0; }
 </section>
 <section id="experience">
 <h2>Experience</h2>
-<article class="job"><div><h3>Fortreum</h3><p>Cyber Defense and Readiness Consultant</p><p>Full-time · Remote</p><p class="meta">Oct 2025 to present</p></div><p>Support federal compliance readiness through gap assessments, control documentation, and evidence validation. Review SSPs, POA&amp;Ms, policies, and assessment reports for client delivery.</p></article>
-<article class="job"><div><h3>Salesforce</h3><p>Product Analyst</p><p>Contract · Remote</p><p class="meta">Aug 2023 to Oct 2025</p></div><p>Supported a nine-workstream federal enclave migration. Translated stakeholder requirements into delivery plans and owned user acceptance testing, from test scenarios through sign-off criteria.</p></article>
-<article class="job"><div><h3>Komodo Health</h3><p>Full-time · Remote</p><ul class="job-roles"><li><p>Salesforce Consultant II</p><p class="meta">Mar 2022 to Aug 2023</p></li><li><p>Salesforce Consultant</p><p class="meta">Jan 2020 to Mar 2022</p></li></ul></div><p>Delivered 15+ Salesforce implementations in healthcare and life sciences. Produced traceability matrices, test plans, and quality reports for validation against 21 CFR Part 11, Annex 11, and GAMP 5.</p></article>
+<article class="job"><div><h3>Fortreum</h3><p>Cyber Defense and Readiness Consultant</p><p>Full-time · Remote</p><p class="meta">Oct 2025 to present</p></div><ul class="job-details">
+<li>Conduct security control gap assessments for defense-sector clients pursuing CMMC, NIST SP 800-171, and FedRAMP readiness. Document findings and recommend remediation.</li>
+<li>Lead interviews and working sessions to understand how teams implement controls. Collect and validate evidence, record decisions, and maintain assessment workpapers.</li>
+<li>Review dozens of client deliverables, including assessment reports, system security plans, plans of action and milestones, policies, procedures, and evidence packages.</li>
+<li>Build assessment templates and procedures, recommend corrections to control documentation, and coordinate deliverables with project managers and consulting teams.</li>
+</ul></article>
+<article class="job"><div><h3>Salesforce</h3><p>Product Analyst</p><p>Contract · Remote</p><p class="meta">Aug 2023 to Oct 2025</p></div><ul class="job-details">
+<li>Supported a nine-workstream migration of U.S. federal and public sector operations into a dedicated environment designed for CMMC compliance.</li>
+<li>Worked with business and technical teams to map current and future workflows, write user stories, build delivery roadmaps, and communicate progress across workstreams.</li>
+<li>Owned user acceptance testing for applications in the secure environment, from defining test scenarios and sign-off criteria through coordinating final acceptance.</li>
+</ul></article>
+<article class="job"><div><h3>Komodo Health</h3><p>Full-time · Remote</p><ul class="job-roles"><li><p>Salesforce Consultant II</p><p class="meta">Mar 2022 to Aug 2023</p></li><li><p>Salesforce Consultant</p><p class="meta">Jan 2020 to Mar 2022</p></li></ul></div><ul class="job-details">
+<li>Delivered 15+ Salesforce implementations for healthcare, pharmaceutical, and life sciences clients. Worked with client stakeholders on HIPAA and GDPR requirements.</li>
+<li>Supported validation against 21 CFR Part 11, Annex 11, and GAMP 5 by developing requirements traceability matrices, test plans, and quality reports.</li>
+<li>Owned defect management and audit evidence collection across teams. Improved testing workflows and documentation to make validation more efficient.</li>
+</ul></article>
 <article class="job"><div><h3>OneTrust</h3><p>Salesforce Administrator</p><p>Contract · Remote</p><p class="meta">Nov 2019 to Jan 2020</p></div></article>
 <article class="job"><div><h3>San Diego Workforce Partnership</h3><p>Salesforce Administrator</p><p>Internship · On-site in San Diego, CA</p><p class="meta">Sep 2019 to Nov 2019</p></div></article>
 </section>
@@ -180,5 +195,6 @@ footer { padding: .65rem 0; }
 </div>
 </body>
 </html>
+
 
 

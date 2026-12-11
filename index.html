@@ -97,6 +97,10 @@ footer { padding: .65rem 0; }
 @media (max-width: 445px) { .cards { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: reduce) { .sculpture { animation: none; } .button { transition: none; } }
 @media print { header, .scene, .links, footer { display: none; } .hero { display: block; background: white; color: black; } .hero .lead, .eyebrow { color: black; } .wrap { width: 100%; } article, section { break-inside: avoid; } }
+.job-roles { margin: .4rem 0 0; padding-inline-start: 1rem; }
+.job-roles li + li, .degree + .degree { margin-top: .65rem; }
+.degree h4 { margin: 0; font-size: 1rem; }
+.degree .meta { margin-top: .15rem; }
 </style>
 </head>
 <body id="top">
@@ -140,13 +144,19 @@ footer { padding: .65rem 0; }
 </section>
 <section id="experience">
 <h2>Experience</h2>
-<article class="job"><div><h3>Fortreum</h3><p>Cyber Defense and Readiness Consultant I</p><p class="meta">Oct 2025 to present</p></div><p>Support federal compliance readiness through gap assessments, control documentation, and evidence validation. Review SSPs, POA&amp;Ms, policies, and assessment reports for client delivery.</p></article>
-<article class="job"><div><h3>Salesforce</h3><p>Product Analyst</p><p class="meta">Aug 2023 to Oct 2025</p></div><p>Supported a nine-workstream federal enclave migration. Translated stakeholder requirements into delivery plans and owned user acceptance testing, from test scenarios through sign-off criteria.</p></article>
-<article class="job"><div><h3>Komodo Health</h3><p>Business Analyst II</p><p class="meta">Jan 2020 to Aug 2023</p></div><p>Delivered 15+ Salesforce implementations in healthcare and life sciences. Produced traceability matrices, test plans, and quality reports for validation against 21 CFR Part 11, Annex 11, and GAMP 5.</p></article>
+<article class="job"><div><h3>Fortreum</h3><p>Cyber Defense and Readiness Consultant</p><p>Full-time · Remote</p><p class="meta">Oct 2025 to present</p></div><p>Support federal compliance readiness through gap assessments, control documentation, and evidence validation. Review SSPs, POA&amp;Ms, policies, and assessment reports for client delivery.</p></article>
+<article class="job"><div><h3>Salesforce</h3><p>Product Analyst</p><p>Contract · Remote</p><p class="meta">Aug 2023 to Oct 2025</p></div><p>Supported a nine-workstream federal enclave migration. Translated stakeholder requirements into delivery plans and owned user acceptance testing, from test scenarios through sign-off criteria.</p></article>
+<article class="job"><div><h3>Komodo Health</h3><p>Full-time · Remote</p><ul class="job-roles"><li><p>Salesforce Consultant II</p><p class="meta">Mar 2022 to Aug 2023</p></li><li><p>Salesforce Consultant</p><p class="meta">Jan 2020 to Mar 2022</p></li></ul></div><p>Delivered 15+ Salesforce implementations in healthcare and life sciences. Produced traceability matrices, test plans, and quality reports for validation against 21 CFR Part 11, Annex 11, and GAMP 5.</p></article>
+<article class="job"><div><h3>OneTrust</h3><p>Salesforce Administrator</p><p>Contract · Remote</p><p class="meta">Nov 2019 to Jan 2020</p></div></article>
+<article class="job"><div><h3>San Diego Workforce Partnership</h3><p>Salesforce Administrator</p><p>Internship · On-site in San Diego, CA</p><p class="meta">Sep 2019 to Nov 2019</p></div></article>
 </section>
 <section class="background" aria-label="Credentials and education">
 <div><h3>Credentials</h3><p>CMMC Registered Practitioner, AWS Certified Cloud Practitioner, Microsoft Azure Fundamentals, and Salesforce Administrator, Platform App Builder, and Platform Developer I.</p></div>
-<div><h3>Education</h3><p>Bachelor of Science in Natural Science, Excelsior College</p></div>
+<div>
+<h3>Education</h3>
+<article class="degree"><h4>Penn State University</h4><p>Master of Professional Studies (MPS), Cybersecurity Analytics and Operations</p><p class="meta">In progress · Aug 2026 to expected Aug 2028</p></article>
+<article class="degree"><h4>Excelsior University</h4><p>Bachelor of Science, Natural Science</p><p class="meta">Aug 2013 to May 2017</p></article>
+</div>
 </section>
 <section id="contact"><h2>Contact</h2><div class="links"><a class="button" href="https://www.linkedin.com/in/clairetorrez/">Connect on LinkedIn</a><a href="https://github.com/clairetorrez">View GitHub profile</a></div></section>
 </main>
@@ -154,3 +164,4 @@ footer { padding: .65rem 0; }
 </div>
 </body>
 </html>
+

@@ -175,6 +175,11 @@ footer { padding: .65rem 0; }
 .cert-label { display:flex; align-items:center; gap:.7rem; }
 .cert-label .meta { margin-top:.18rem; }
 .cert-badge { flex:none; object-fit:contain; border-radius:8px; }
+.skill-groups { margin-top:.75rem; }
+.skill-row { display:grid; grid-template-columns:minmax(12rem, 1fr) 3fr; align-items:center; gap:.5rem 1rem; padding:.55rem 0; }
+.skill-row + .skill-row { border-top:1px solid var(--line); }
+.skill-row .skills { margin:0; }
+@media (max-width:620px) { .skill-row { grid-template-columns:1fr; } }
 </style>
 </head>
 <body id="top">
@@ -182,7 +187,7 @@ footer { padding: .65rem 0; }
 <div class="wrap">
 <header>
 <a class="brand" href="#top"><span class="brand-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="13" fill="#214437"/><path d="M9 13l6 3a11 11 0 0 1 10 0l6-3v10a11 11 0 0 1-22 0z" fill="#cee7b7"/><circle cx="15.5" cy="22" r="4" fill="#fffaf0"/><circle cx="24.5" cy="22" r="4" fill="#fffaf0"/><circle cx="15.5" cy="22" r="1.6" fill="#214437"/><circle cx="24.5" cy="22" r="1.6" fill="#214437"/><path d="M18 26h4l-2 3zM31 5l1.2 3.8L36 10l-3.8 1.2L31 15l-1.2-3.8L26 10l3.8-1.2z" fill="#efd48f"/></svg></span> Claire Torrez</a>
-<nav aria-label="Main navigation"><a href="#about">About</a><a href="#resume">Resume</a><a href="#work">Projects</a><a href="#labs">Labs</a><a href="#certifications">Certifications</a><a href="#contact">Connect</a></nav>
+<nav aria-label="Main navigation"><a href="#about">About</a><a href="#resume">Resume</a><a href="#work">Projects</a><a href="#skills">Skills</a><a href="#certifications">Certifications</a><a href="#contact">Connect</a></nav>
 </header>
 <main id="main">
 <section class="hero" aria-labelledby="name">
@@ -204,32 +209,36 @@ footer { padding: .65rem 0; }
 </div>
 </section>
 <section id="work">
-<h2>Selected projects</h2>
+<h2>Projects</h2>
 <div class="cards">
 <article class="card hub">
 <a class="project-preview" href="https://cmmc-practitioner-hub.vercel.app/"><img src="cmmc-preview.webp" width="760" height="428" alt="CMMC Practitioner Hub homepage with its assessment roadmap and navigation" loading="lazy" decoding="async"></a>
-<div class="card-body"><p class="meta">Federal compliance</p><h3>CMMC Practitioner Hub</h3><p>A reference for practitioners working through CUI scoping, evidence, cloud inheritance, and assessment readiness.</p><ul class="skills" aria-label="Skills used" role="list"><li>CUI scoping</li><li>Control mapping</li><li>Evidence readiness</li><li>Regulatory research</li></ul><a href="https://cmmc-practitioner-hub.vercel.app/">Visit practitioner hub <span aria-hidden="true">↗</span></a></div>
+<div class="card-body"><p class="meta">Federal compliance</p><h3>CMMC Practitioner Hub</h3><p>A reference for practitioners working through CUI scoping, evidence, cloud inheritance, and assessment readiness.</p><ul class="skills" aria-label="Skills used" role="list"><li>CUI scoping</li><li>Control mapping</li><li>Evidence readiness</li><li>Regulatory research</li></ul><div class="card-links"><a href="https://cmmc-practitioner-hub.vercel.app/">Visit practitioner hub <span aria-hidden="true">↗</span></a><a href="https://github.com/clairetorrez/cmmc-practitioner-hub">Private repo</a></div></div>
 </article>
 <article class="card radar">
 <a class="project-preview" href="https://cybergrc-radar.vercel.app/"><img src="radar-preview.webp" width="760" height="428" alt="Cyber GRC Radar homepage with its opportunity feed and category filters" loading="lazy" decoding="async"></a>
-<div class="card-body"><p class="meta">Resource discovery</p><h3>Cyber GRC Radar</h3><p>A curated feed of cybersecurity training, certification deals, events, and career resources.</p><ul class="skills" aria-label="Skills used" role="list"><li>GitHub Actions</li><li>Source validation</li><li>Content curation</li></ul><a href="https://cybergrc-radar.vercel.app/">Explore the feed <span aria-hidden="true">↗</span></a></div>
+<div class="card-body"><p class="meta">Resource discovery</p><h3>Cyber GRC Radar</h3><p>A curated feed of cybersecurity training, certification deals, events, and career resources.</p><ul class="skills" aria-label="Skills used" role="list"><li>GitHub Actions</li><li>Source validation</li><li>Content curation</li></ul><div class="card-links"><a href="https://cybergrc-radar.vercel.app/">Explore the feed <span aria-hidden="true">↗</span></a><a href="https://github.com/clairetorrez/cybergrc-radar">View repo</a></div></div>
 </article>
 <article class="card roadmap">
 <a class="project-preview" href="https://grc-engineering-roadmap.vercel.app/"><img src="roadmap-preview.webp" width="760" height="428" alt="GRC Engineering Roadmap homepage with certification focus and curriculum levels" loading="lazy" decoding="async"></a>
-<div class="card-body"><p class="meta">GRC engineering</p><h3>GRC Engineering Roadmap</h3><p>A self-paced curriculum with labs, milestones, and a tracker for practical GRC engineering skills.</p><ul class="skills" aria-label="Skills used" role="list"><li>Curriculum design</li><li>Progress tracking</li><li>JavaScript</li></ul><div class="card-links"><a href="https://grc-engineering-roadmap.vercel.app/">Explore roadmap <span aria-hidden="true">↗</span></a><a href="https://github.com/clairetorrez/grc-engineering-roadmap">Source</a></div></div>
+<div class="card-body"><p class="meta">GRC engineering</p><h3>GRC Engineering Roadmap</h3><p>A self-paced curriculum with labs, milestones, and a tracker for practical GRC engineering skills.</p><ul class="skills" aria-label="Skills used" role="list"><li>Curriculum design</li><li>Progress tracking</li><li>JavaScript</li></ul><div class="card-links"><a href="https://grc-engineering-roadmap.vercel.app/">Explore roadmap <span aria-hidden="true">↗</span></a><a href="https://github.com/clairetorrez/grc-engineering-roadmap">View repo</a></div></div>
+</article>
+
+<article class="card audit">
+<a class="project-preview" href="https://github.com/clairetorrez/itgc-testing/blob/main/itgc-testing-workbook.xlsx"><img src="itgc-preview.webp" width="760" height="428" alt="Excerpt from the Control tests sheet showing sample IT general controls" loading="lazy" decoding="async"></a>
+<div class="card-body"><p class="meta">IT audit</p><h3>IT General Controls Testing</h3><p>A 10-control workbook with eight manual tests using fictional evidence and two automated Ubuntu lab checks.</p><ul class="skills" aria-label="Skills used" role="list"><li>ITGC testing</li><li>Audit workpapers</li><li>Linux</li><li>Python</li></ul><div class="card-links"><a href="https://github.com/clairetorrez/itgc-testing">Review workpapers <span aria-hidden="true">↗</span></a><a href="https://github.com/clairetorrez/itgc-testing">View repo</a></div></div>
+</article>
+<article class="card lab-card">
+<div class="card-body"><p class="meta">Terraform · AWS</p><h3>First Compliant Resource</h3><p>Provisioned an S3 storage baseline with encryption, public access restrictions, versioning, and logging. Mapped the configuration and machine-readable evidence to NIST SP 800-53 controls.</p><ul class="skills" aria-label="Skills used" role="list"><li>Terraform</li><li>AWS S3</li><li>NIST SP 800-53</li><li>Evidence automation</li></ul><div class="card-links"><a href="https://github.com/clairetorrez/cgep-labs#lab-23-first-compliant-resource">Review the lab and evidence <span aria-hidden="true">↗</span></a><a href="https://github.com/clairetorrez/cgep-labs">View repo</a></div></div>
 </article>
 </div>
 </section>
-<section id="labs" aria-labelledby="labs-title">
-<h2 id="labs-title">Labs</h2>
-<div class="cards lab-cards">
-<article class="card audit">
-<a class="project-preview" href="https://github.com/clairetorrez/itgc-testing/blob/main/itgc-testing-workbook.xlsx"><img src="itgc-preview.webp" width="760" height="428" alt="Excerpt from the Control tests sheet showing sample IT general controls" loading="lazy" decoding="async"></a>
-<div class="card-body"><p class="meta">IT audit</p><h3>IT General Controls Testing</h3><p>A 10-control workbook with eight manual tests using fictional evidence and two automated Ubuntu lab checks.</p><ul class="skills" aria-label="Skills used" role="list"><li>ITGC testing</li><li>Audit workpapers</li><li>Linux</li><li>Python</li></ul><a href="https://github.com/clairetorrez/itgc-testing">Review workpapers <span aria-hidden="true">↗</span></a></div>
-</article>
-<article class="card lab-card">
-<div class="card-body"><p class="meta">Terraform · AWS</p><h3>First Compliant Resource</h3><p>Provisioned an S3 storage baseline with encryption, public access restrictions, versioning, and logging. Mapped the configuration and machine-readable evidence to NIST SP 800-53 controls.</p><ul class="skills" aria-label="Skills used" role="list"><li>Terraform</li><li>AWS S3</li><li>NIST SP 800-53</li><li>Evidence automation</li></ul><a href="https://github.com/clairetorrez/cgep-labs#lab-23-first-compliant-resource">Review the lab and evidence <span aria-hidden="true">↗</span></a></div>
-</article>
+<section id="skills" aria-labelledby="skills-title">
+<h2 id="skills-title">Skills and tooling</h2>
+<div class="skill-groups">
+<div class="skill-row"><h3>GRC and compliance</h3><ul class="skills" role="list"><li>CMMC</li><li>FedRAMP</li><li>NIST SP 800-171</li><li>Control mapping</li><li>SSPs and POA&amp;Ms</li></ul></div>
+<div class="skill-row"><h3>IT audit and assurance</h3><ul class="skills" role="list"><li>ITGC testing</li><li>Evidence validation</li><li>Gap assessments</li><li>Remediation planning</li></ul></div>
+<div class="skill-row"><h3>Cloud and automation</h3><ul class="skills" role="list"><li>AWS S3</li><li>Terraform</li><li>Linux</li><li>Python</li><li>GitHub Actions</li></ul></div>
 </div>
 </section>
 <section id="resume" aria-labelledby="resume-title">
@@ -309,12 +318,13 @@ footer { padding: .65rem 0; }
 </main>
 <footer class="site-footer">
 <span class="footer-name">Claire Torrez</span>
-<nav aria-label="Footer navigation"><a href="#about">About</a><a href="#resume">Resume</a><a href="#work">Projects</a><a href="#labs">Labs</a><a href="#certifications">Certifications</a><a href="#contact">Connect</a></nav>
+<nav aria-label="Footer navigation"><a href="#about">About</a><a href="#resume">Resume</a><a href="#work">Projects</a><a href="#skills">Skills</a><a href="#certifications">Certifications</a><a href="#contact">Connect</a></nav>
 <a class="footer-top" href="#top">Back to top</a>
 </footer>
 </div>
 </body>
 </html>
+
 
 
 

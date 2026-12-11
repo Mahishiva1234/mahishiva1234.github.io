@@ -112,6 +112,23 @@ footer { padding: .65rem 0; }
 .card .project-preview { display: block; flex: none; aspect-ratio: 16 / 9; overflow: hidden; background: var(--line); border-bottom: 1px solid var(--line); }
 .project-preview img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .card .project-preview:focus-visible { outline-offset: -4px; }
+.about-layout { display: grid; grid-template-columns: 1fr 2fr; gap: 1rem 2rem; }
+.about-copy { max-width: 69ch; color: var(--muted); }
+.about-copy p + p { margin-top: .7rem; }
+.section-heading { display: flex; align-items: center; justify-content: space-between; gap: .75rem 1rem; flex-wrap: wrap; }
+.resume-download { display: inline-flex; align-items: center; min-height: 44px; }
+.resume-subhead, .resume-education { margin-top: 1rem; }
+.resume-education p { color: var(--muted); }
+.resume-education h3 { margin-bottom: .5rem; }
+#work .cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.lab-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.lab-cards .project-preview { aspect-ratio: 2.5; }
+.lab-cards .project-preview img { object-position: top; }
+.lab-card { background: var(--panel); }
+.cert-group { margin-top: 1rem; }
+.cert-card h4 { margin: 0; font-size: 1rem; line-height: 1.3; }
+@media (max-width: 760px) { #work .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 550px) { .about-layout, #work .cards, .lab-cards { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body id="top">
@@ -119,7 +136,7 @@ footer { padding: .65rem 0; }
 <div class="wrap">
 <header>
 <a class="brand" href="#top"><span class="brand-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="13" fill="#214437"/><path d="M9 13l6 3a11 11 0 0 1 10 0l6-3v10a11 11 0 0 1-22 0z" fill="#cee7b7"/><circle cx="15.5" cy="22" r="4" fill="#fffaf0"/><circle cx="24.5" cy="22" r="4" fill="#fffaf0"/><circle cx="15.5" cy="22" r="1.6" fill="#214437"/><circle cx="24.5" cy="22" r="1.6" fill="#214437"/><path d="M18 26h4l-2 3zM31 5l1.2 3.8L36 10l-3.8 1.2L31 15l-1.2-3.8L26 10l3.8-1.2z" fill="#efd48f"/></svg></span> Claire Torrez</a>
-<nav aria-label="Main navigation"><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a></nav>
+<nav aria-label="Main navigation"><a href="#about">About</a><a href="#resume">Résumé</a><a href="#work">Projects</a><a href="#labs">Labs</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a></nav>
 </header>
 <main id="main">
 <section class="hero" aria-labelledby="name">
@@ -131,6 +148,16 @@ footer { padding: .65rem 0; }
 <div class="links"><a class="button" href="#work">Explore my work</a><a href="https://github.com/clairetorrez">GitHub</a></div>
 </div>
 <div class="scene" aria-hidden="true"><div class="sculpture"><div class="face front"></div><div class="face right"></div><div class="face back"></div><div class="face left"></div><div class="face top"></div><div class="face bottom"></div></div></div>
+</section>
+<section id="about" aria-labelledby="about-title">
+<div class="about-layout">
+<h2 id="about-title">About</h2>
+<div class="about-copy">
+<p>I’m a cybersecurity and compliance consultant in San Diego. At Fortreum, I help defense-sector clients assess how their security controls work, review the evidence behind them, and decide what to fix for CMMC, NIST SP 800-171, and FedRAMP readiness.</p>
+<p>I came to cybersecurity through Salesforce implementations in healthcare and life sciences. At Salesforce, I supported a federal enclave migration and led user acceptance testing. That experience shaped how I approach assessments today, from defining what a control should do to testing how it works in practice.</p>
+<p>I’m pursuing an MPS in Cybersecurity Analytics and Operations at Penn State. Outside client work, I build hands-on labs in cloud controls, evidence automation, and IT general controls testing.</p>
+</div>
+</div>
 </section>
 <section id="work">
 <h2>Selected projects</h2>
@@ -147,14 +174,23 @@ footer { padding: .65rem 0; }
 <a class="project-preview" href="https://grc-engineering-roadmap.vercel.app/"><img src="roadmap-preview.webp" width="760" height="428" alt="GRC Engineering Roadmap homepage with certification focus and curriculum levels" loading="lazy" decoding="async"></a>
 <div class="card-body"><p class="meta">GRC engineering</p><h3>GRC Engineering Roadmap</h3><p>A self-paced curriculum with labs, milestones, and a tracker for practical GRC engineering skills.</p><div class="card-links"><a href="https://grc-engineering-roadmap.vercel.app/">Explore roadmap <span aria-hidden="true">↗</span></a><a href="https://github.com/clairetorrez/grc-engineering-roadmap">Source</a></div></div>
 </article>
+</div>
+</section>
+<section id="labs" aria-labelledby="labs-title">
+<h2 id="labs-title">Labs</h2>
+<div class="cards lab-cards">
 <article class="card audit">
 <a class="project-preview" href="https://github.com/clairetorrez/itgc-testing/blob/main/itgc-testing-workbook.xlsx"><img src="itgc-preview.webp" width="760" height="428" alt="Excerpt from the Control tests sheet showing sample IT general controls" loading="lazy" decoding="async"></a>
 <div class="card-body"><p class="meta">IT audit</p><h3>IT General Controls Testing</h3><p>A 10-control workbook with eight manual tests using fictional evidence and two automated Ubuntu lab checks.</p><a href="https://github.com/clairetorrez/itgc-testing">Review workpapers <span aria-hidden="true">↗</span></a></div>
 </article>
+<article class="card lab-card">
+<div class="card-body"><p class="meta">Terraform · AWS</p><h3>First Compliant Resource</h3><p>Provisioned an S3 storage baseline with encryption, public access restrictions, versioning, and logging. Mapped the configuration and machine-readable evidence to NIST SP 800-53 controls.</p><a href="https://github.com/clairetorrez/cgep-labs#lab-23-first-compliant-resource">Review the lab and evidence <span aria-hidden="true">↗</span></a></div>
+</article>
 </div>
 </section>
-<section id="experience">
-<h2>Experience</h2>
+<section id="resume" aria-labelledby="resume-title">
+<div class="section-heading"><h2 id="resume-title">Résumé</h2><a class="button resume-download" href="Claire-Torrez-Resume.pdf" download>Download résumé (PDF)</a></div>
+<h3 id="experience" class="resume-subhead">Experience</h3>
 <article class="job"><div><h3>Fortreum</h3><p>Cyber Defense and Readiness Consultant</p><p>Full-time · Remote</p><p class="meta">Oct 2025 to present</p></div><ul class="job-details">
 <li>Conduct security control gap assessments for defense-sector clients pursuing CMMC, NIST SP 800-171, and FedRAMP readiness. Document findings and recommend remediation.</li>
 <li>Lead interviews and working sessions to understand how teams implement controls. Collect and validate evidence, record decisions, and maintain assessment workpapers.</li>
@@ -171,26 +207,30 @@ footer { padding: .65rem 0; }
 <li>Supported validation against 21 CFR Part 11, Annex 11, and GAMP 5 by developing requirements traceability matrices, test plans, and quality reports.</li>
 <li>Owned defect management and audit evidence collection across teams. Improved testing workflows and documentation to make validation more efficient.</li>
 </ul></article>
-</section>
-<section id="certifications" aria-labelledby="cert-title">
-<h2 id="cert-title">Certifications</h2>
-<ul class="cert-grid" role="list">
-<li class="cert-card"><h3>Certified GRC Engineer – Auditor Specialty (CGE-AUD)</h3><p class="meta">GRC Engineering Club</p><a href="https://cert.grcengclub.com/verify/cgeaud-c6310db0-b9be-cfe3-1581-5dcf4de9137e" aria-label="Verify Certified GRC Engineer – Auditor Specialty (CGE-AUD)">Verify credential <span aria-hidden="true">↗</span></a></li>
-<li class="cert-card"><h3>ISO/IEC 27701:2025 Lead Auditor</h3><p class="meta">Mastermind Assurance</p><a href="https://www.credly.com/badges/eb6fb9f1-3428-4b3f-9610-6faf4554f980/public_url" aria-label="Verify ISO/IEC 27701:2025 Lead Auditor">Verify credential <span aria-hidden="true">↗</span></a></li>
-<li class="cert-card"><h3>CMMC Registered Practitioner (RP)</h3><p class="meta">The Cyber AB</p><a href="https://badges.parchment.com/public/assertions/L9E43uAJQme0HYEAMO0sQw" aria-label="Verify CMMC Registered Practitioner (RP)">Verify credential <span aria-hidden="true">↗</span></a></li>
-<li class="cert-card"><h3>AWS Certified Cloud Practitioner</h3><p class="meta">Amazon Web Services</p><a href="https://www.credly.com/badges/360a6498-c014-4125-a533-a97718b5acaa" aria-label="Verify AWS Certified Cloud Practitioner">Verify credential <span aria-hidden="true">↗</span></a></li>
-<li class="cert-card"><h3>Microsoft Certified: Azure Fundamentals (AZ-900)</h3><p class="meta">Microsoft</p><a href="https://learn.microsoft.com/en-gb/users/clairetorrez-4084/credentials/43ca0d88b1b393c8" aria-label="Verify Microsoft Certified: Azure Fundamentals (AZ-900)">Verify credential <span aria-hidden="true">↗</span></a></li>
-<li class="cert-card"><h3>Salesforce Certified Administrator</h3><p class="meta">Salesforce</p><a href="https://trailblazer.salesforce.com/credentials/certification" aria-label="Verify on Salesforce for Salesforce Certified Administrator">Verify on Salesforce <span aria-hidden="true">↗</span></a></li>
-<li class="cert-card"><h3>Salesforce Certified Platform App Builder</h3><p class="meta">Salesforce</p><a href="https://trailblazer.salesforce.com/credentials/certification" aria-label="Verify on Salesforce for Salesforce Certified Platform App Builder">Verify on Salesforce <span aria-hidden="true">↗</span></a></li>
-<li class="cert-card"><h3>Salesforce Certified Platform Developer I</h3><p class="meta">Salesforce</p><a href="https://trailblazer.salesforce.com/credentials/certification" aria-label="Verify on Salesforce for Salesforce Certified Platform Developer I">Verify on Salesforce <span aria-hidden="true">↗</span></a></li>
-</ul>
-</section>
-<section class="background" aria-label="Education">
+<div class="resume-education">
 <div>
 <h3>Education</h3>
 <article class="degree"><h4>Penn State University</h4><p>Master of Professional Studies (MPS), Cybersecurity Analytics and Operations</p><p class="meta">In progress · Aug 2026 to expected Aug 2028</p></article>
 <article class="degree"><h4>Excelsior University</h4><p>Bachelor of Science, Natural Science</p><p class="meta">Aug 2013 to May 2017</p></article>
 </div>
+</div>
+</section>
+<section id="certifications" aria-labelledby="cert-title">
+<h2 id="cert-title">Certifications</h2>
+<div class="cert-group"><h3>Governance, risk &amp; compliance</h3><ul class="cert-grid" role="list">
+<li class="cert-card"><h4>Certified GRC Engineer – Auditor Specialty (CGE-AUD)</h4><p class="meta">GRC Engineering Club</p><a href="https://cert.grcengclub.com/verify/cgeaud-c6310db0-b9be-cfe3-1581-5dcf4de9137e" aria-label="Verify Certified GRC Engineer – Auditor Specialty (CGE-AUD)">Verify credential <span aria-hidden="true">↗</span></a></li>
+<li class="cert-card"><h4>ISO/IEC 27701:2025 Lead Auditor</h4><p class="meta">Mastermind Assurance</p><a href="https://www.credly.com/badges/eb6fb9f1-3428-4b3f-9610-6faf4554f980/public_url" aria-label="Verify ISO/IEC 27701:2025 Lead Auditor">Verify credential <span aria-hidden="true">↗</span></a></li>
+<li class="cert-card"><h4>CMMC Registered Practitioner (RP)</h4><p class="meta">The Cyber AB</p><a href="https://badges.parchment.com/public/assertions/L9E43uAJQme0HYEAMO0sQw" aria-label="Verify CMMC Registered Practitioner (RP)">Verify credential <span aria-hidden="true">↗</span></a></li>
+</ul></div>
+<div class="cert-group"><h3>Cloud</h3><ul class="cert-grid" role="list">
+<li class="cert-card"><h4>AWS Certified Cloud Practitioner</h4><p class="meta">Amazon Web Services</p><a href="https://www.credly.com/badges/360a6498-c014-4125-a533-a97718b5acaa" aria-label="Verify AWS Certified Cloud Practitioner">Verify credential <span aria-hidden="true">↗</span></a></li>
+<li class="cert-card"><h4>Microsoft Certified: Azure Fundamentals (AZ-900)</h4><p class="meta">Microsoft</p><a href="https://learn.microsoft.com/en-gb/users/clairetorrez-4084/credentials/43ca0d88b1b393c8" aria-label="Verify Microsoft Certified: Azure Fundamentals (AZ-900)">Verify credential <span aria-hidden="true">↗</span></a></li>
+</ul></div>
+<div class="cert-group"><h3>Salesforce</h3><ul class="cert-grid" role="list">
+<li class="cert-card"><h4>Salesforce Certified Administrator</h4><p class="meta">Salesforce</p><a href="https://trailblazer.salesforce.com/credentials/certification" aria-label="Verify on Salesforce for Salesforce Certified Administrator">Verify on Salesforce <span aria-hidden="true">↗</span></a></li>
+<li class="cert-card"><h4>Salesforce Certified Platform App Builder</h4><p class="meta">Salesforce</p><a href="https://trailblazer.salesforce.com/credentials/certification" aria-label="Verify on Salesforce for Salesforce Certified Platform App Builder">Verify on Salesforce <span aria-hidden="true">↗</span></a></li>
+<li class="cert-card"><h4>Salesforce Certified Platform Developer I</h4><p class="meta">Salesforce</p><a href="https://trailblazer.salesforce.com/credentials/certification" aria-label="Verify on Salesforce for Salesforce Certified Platform Developer I">Verify on Salesforce <span aria-hidden="true">↗</span></a></li>
+</ul></div>
 </section>
 <section id="contact"><h2>Contact</h2><div class="links"><a class="button" href="https://www.linkedin.com/in/clairetorrez/">Connect on LinkedIn</a><a href="https://github.com/clairetorrez">View GitHub profile</a></div></section>
 </main>
@@ -198,6 +238,7 @@ footer { padding: .65rem 0; }
 </div>
 </body>
 </html>
+
 
 
 

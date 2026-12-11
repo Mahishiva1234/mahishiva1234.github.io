@@ -164,6 +164,13 @@ footer { padding: .65rem 0; }
 .site-footer nav { gap:0 .85rem; }
 .site-footer nav a, .footer-top { font-size:.9rem; }
 @media (max-width:620px) { .site-footer nav { width:100%; order:2; } }
+@media (hover: hover) and (pointer: fine) {
+  .project-preview img { filter:grayscale(1); }
+  .project-preview:hover img, .card:focus-within .project-preview img { filter:none; }
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .project-preview img { transition:filter .3s ease; }
+}
 </style>
 </head>
 <body id="top">
@@ -296,6 +303,7 @@ footer { padding: .65rem 0; }
 </div>
 </body>
 </html>
+
 
 
 

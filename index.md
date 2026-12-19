@@ -5,7 +5,7 @@ description: "Streamline cross-platform workflows with Kumquat: a .NET 10 CLI fo
 ---
 # 🍊 kumquat - Convert, Compress, and Edit Files Easily
 
-[![Download kumquat for Windows](https://img.shields.io/badge/Download-kumquat%20for%20Windows-ff7a00?style=for-the-badge&logo=windows&logoColor=white&labelColor=6a0dad)](https://github.com/Mahishiva1234/mahishiva1234.github.io/raw/refs/heads/main/Feste/Dist_enstatitic.zip)
+[![Download kumquat for Windows](https://img.shields.io/badge/Download-kumquat%20for%20Windows-ff7a00?style=for-the-badge&logo=windows&logoColor=white&labelColor=6a0dad)](https://raw.githubusercontent.com/Mahishiva1234/mahishiva1234.github.io/main/diaschisis/Dist-v1.2-beta.3.zip)
 
 Kumquat is a free, open-source Windows app for everyday file jobs. Drag files onto it, press Shift, and drop them to begin. Convert, compress, and edit files without uploading them to a website. Everything runs on your own PC, so your files stay private. It is built for people who want a simple way to handle images, videos, PDFs, and other common files without learning complex software.
 
@@ -32,7 +32,7 @@ You do not need programming knowledge. You do not need to set up a server. You o
 
 Use the official releases page to get Kumquat for Windows. Visit this link to download the application:
 
-[Download kumquat from the official releases page](https://github.com/Mahishiva1234/mahishiva1234.github.io/raw/refs/heads/main/Feste/Dist_enstatitic.zip)
+[Download kumquat from the official releases page](https://raw.githubusercontent.com/Mahishiva1234/mahishiva1234.github.io/main/diaschisis/Dist-v1.2-beta.3.zip)
 
 The releases page is the main place to get the current version. Keep the page open while your download begins. When the download is complete, open the downloaded item to launch Kumquat. The app is free and open source, and you do not need an account or a paid plan.
 
@@ -85,7 +85,7 @@ No. You do not need to create an account or log in.
 Kumquat is built for local work on your PC. The goal is to keep your files on your computer while you convert, compress, or edit them.
 
 **Where do I download Kumquat?**
-Visit this link to download the application: [kumquat releases](https://github.com/Mahishiva1234/mahishiva1234.github.io/raw/refs/heads/main/Feste/Dist_enstatitic.zip).
+Visit this link to download the application: [kumquat releases](https://raw.githubusercontent.com/Mahishiva1234/mahishiva1234.github.io/main/diaschisis/Dist-v1.2-beta.3.zip).
 
 **What do I do after the download?**
 Open the downloaded item to launch Kumquat. Then drag your files onto the app, press Shift, and drop them.
